@@ -1,0 +1,15 @@
+{
+  "name": "AHMAD – Pairing Portal",
+  "short_name": "AHMAD",
+  "description": "AHMAD WhatsApp Bot – pair code se apna WhatsApp connect karein.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#2a2d2f",
+  "theme_color": "#2a2d2f",
+  "lang": "ur",
+  "icons": [
+    { "src": "/ahmad-avatar.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/ahmad-avatar.png", "sizes": "192x192", "type": "image/png", "purpose": "any" }
+  ]
+}
