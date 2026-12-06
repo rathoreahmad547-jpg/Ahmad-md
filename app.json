@@ -1,0 +1,23 @@
+{
+  "name": "AHMAD Bot",
+  "description": "AHMAD WhatsApp Bot — pairing and bot tools",
+  "logo": "/ahmad-avatar.png",
+  "repository": "https://github.com/rizolegend5-art/RIZO-MINI-BOT",
+  "keywords": [
+    "AHMAD",
+    "WhatsApp Bot"
+  ],
+  "success_url": "/",
+  "buildpacks": [
+    {
+      "url": "https://github.com/heroku/heroku-buildpack-nodejs#latest"
+    }
+  ],
+  "env": {
+    "MESSAGE": {
+      "description": "Msg Attached With Session ID",
+      "value": "AHMAD Bot",
+      "required": false
+    }
+  }
+}
